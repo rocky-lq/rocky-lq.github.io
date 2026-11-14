@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<span style="color:gray;">Last updated: Oct 1, 2026</span>
+<span style="color:gray;">Last updated: Nov 14, 2026</span>
 
 👋 Hello! This is Qi Luo, a second-year Ph.D. student in Microelectronics at HKUST(GZ), focusing on Computer Architecture.
 
@@ -32,6 +32,8 @@ redirect_from:
   <b>Qi Luo</b>, Kunlin Li, Changxi Liu, Dongsheng Wang, and Yun Chen.
   <br/>
   <em>The International Conference for High Performance Computing, Networking, Storage, and Analysis.</em>
+  <br/>
+  <span style="color:#00688A;">[<a href="{{ '/files/sc26_phantom.pdf' | relative_url }}" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="{{ '/files/sc26_phantom_slides.pdf' | relative_url }}" style="text-decoration:none; color:#00688A;">slides</a>] [<a href="{{ '/files/sc26_phantom_teaser.mp4' | relative_url }}" style="text-decoration:none; color:#00688A;">teaser video</a>]</span>
 </li>
 
 <li>
@@ -40,6 +42,8 @@ redirect_from:
   <b>Qi Luo</b>, Kunlin Li, Ziwen Wang, and Yun Chen.
   <br/>
   <em>NeurIPS 2026 Workshop on Resource-Aware Agentic AI.</em>
+  <br/>
+  <span style="color:#00688A;">[<a href="https://arxiv.org/abs/2609.29707" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
 
 <li>
