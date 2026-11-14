@@ -41,7 +41,7 @@ redirect_from:
   <br/>
   <b>Qi Luo</b>, Kunlin Li, Ziwen Wang, and Yun Chen.
   <br/>
-  <em>NeurIPS 2026 Workshop on Resource-Aware Agentic AI.</em>
+  <em>Conference on Neural Information Processing Systems, Workshop on Resource-Aware Agentic AI.</em>
   <br/>
   <span style="color:#00688A;">[<a href="https://arxiv.org/abs/2609.29707" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
@@ -51,6 +51,8 @@ redirect_from:
   <br/>
   Hanzhuo Tan, Xiaolong Tian, Hanrui Qi, Jiaming Liu, Zuchen Gao, Siyi Wang, <b>Qi Luo</b>, Jing Li, and Yuqun Zhang.
   <br/>
+  <em>Conference on Neural Information Processing Systems, Datasets and Benchmarks Track.</em>
+  <br/>
   <span style="color:#00688A;">[<a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/079cf13ae174c31f148207d94d213bdc-Abstract-Datasets_and_Benchmarks_Track.html" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="https://github.com/albertan017/LLM4Decompile/tree/main/decompile-bench" style="text-decoration:none; color:#00688A;">code</a>] [<a href="https://huggingface.co/collections/LLM4Binary/decompile-bench-68259091c8d49d0ebd5efda9" style="text-decoration:none; color:#00688A;">Dataset</a>]</span>
 </li>
 
@@ -58,6 +60,8 @@ redirect_from:
   <strong style="color:#0b5394">[TOSEM'25]</strong> <b>Prompt-based Code Completion via Multi-Retrieval Augmented Generation.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
   <br/>
   Hanzhuo Tan, <b>Qi Luo</b> (co-first author), Ling Jiang, Zizheng Zhan, Jing Li, Haotian Zhang, and Yuqun Zhang.
+  <br/>
+  <em>ACM Transactions on Software Engineering and Methodology.</em>
   <br/>
   <span style="color:#00688A;">[<a href="https://dl.acm.org/doi/abs/10.1145/3725812" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
@@ -67,6 +71,8 @@ redirect_from:
   <br/>
   Qingyuan Liang, Zhao Zhang, Chen Liu, Zeyu Sun, Wenjie Zhang, Yizhou Chen, Zixiao Zhao, <b>Qi Luo</b>, Wentao Wang, Yanjie Jiang, Yingfei Xiong, and Lu Zhang.
   <br/>
+  <em>IEEE Transactions on Software Engineering.</em>
+  <br/>
   <span style="color:#00688A;">[<a href="https://doi.org/10.1109/TSE.2025.3620145" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
 
@@ -74,6 +80,8 @@ redirect_from:
   <strong style="color:#0b5394">[ACL'25 Findings]</strong> <b>Grammar-Based Code Representation: Is It a Worthy Pursuit for LLMs?</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
   <br/>
   Qingyuan Liang, Zhao Zhang, Zeyu Sun, Zheng Lin, <b>Qi Luo</b>, Yueyi Xiao, Yizhou Chen, Yuqun Zhang, Haotian Zhang, Lu Zhang, Bin Chen, and Yingfei Xiong.
+  <br/>
+  <em>Findings of the Association for Computational Linguistics: ACL 2025.</em>
   <br/>
   <span style="color:#00688A;">[<a href="https://aclanthology.org/2025.findings-acl.807" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
@@ -90,6 +98,8 @@ redirect_from:
    <br/>
    Hanzhuo Tan, <b>Qi Luo</b>, Jing Li, and Yuqun Zhang.
    <br/>
+   <em>Conference on Empirical Methods in Natural Language Processing.</em>
+   <br/>
    <span style="color:#00688A;">[<a href="https://aclanthology.org/2024.emnlp-main.203" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="https://github.com/albertan017/LLM4Decompile" style="text-decoration:none; color:#00688A;">code</a>] [<a href="https://huggingface.co/LLM4Binary" style="text-decoration:none; color:#00688A;">models</a>]</span>
 </li>
 
@@ -97,6 +107,8 @@ redirect_from:
   <strong style="color:#0b5394">[FSE'23]</strong> <b>Enhancing Coverage-Guided Fuzzing via Phantom Program.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
   <br/>
   Mingyuan Wu, Kunqiu Chen, <b>Qi Luo</b>, Jiahong Xiang, Ji Qi, Junjie Chen, Heming Cui, and Yuqun Zhang.
+  <br/>
+  <em>ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering.</em>
   <br/>
   <span style="color:#00688A;">[<a href="https://dl.acm.org/doi/10.1145/3611643.3616294" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
