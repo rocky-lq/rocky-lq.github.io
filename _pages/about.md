@@ -81,7 +81,7 @@ redirect_from:
   <br/>
   Qingyuan Liang, Zhao Zhang, Zeyu Sun, Zheng Lin, <b>Qi Luo</b>, Yueyi Xiao, Yizhou Chen, Yuqun Zhang, Haotian Zhang, Lu Zhang, Bin Chen, and Yingfei Xiong.
   <br/>
-  <em>Findings of the Association for Computational Linguistics: ACL 2025.</em>
+  <em>Findings of the Association for Computational Linguistics: ACL.</em>
   <br/>
   <span style="color:#00688A;">[<a href="https://aclanthology.org/2025.findings-acl.807" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
