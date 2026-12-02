@@ -6,18 +6,18 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<span style="color:gray;">Last updated: Nov 14, 2026</span>
+<span style="color:gray;">Last updated: Dec 2, 2026</span>
 
-👋 Hello! This is Qi Luo, a second-year Ph.D. student in Microelectronics at HKUST(GZ), focusing on Computer Architecture.
+👋 Hello! This is Qi Luo, a second-year Ph.D. student in Microelectronics at HKUST(GZ), focusing on Computer Architecture/System.
 
 📰 News
 ======
-* One paper was accepted by NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI) 🎉🎉🎉
+* Two papers were accepted by AAAI 2027 🎉🎉🎉
 * One paper was accepted by SC'26 🎉🎉🎉
 
 🎓 Education
 ======
-* (2025.06-) Ph.D. in The Hong Kong University of Science and Technology (Guangzhou).
+* (2025.06–2028, expected) Ph.D. in The Hong Kong University of Science and Technology (Guangzhou).
   * Supervised by Prof. [Yun Chen](https://yunchen-juuuump.github.io)
 * (2022.09-2025.06) M.S. in Southern University of Science and Technology.
   * Supervised by Prof. [Yuqun Zhang](https://zhangyuqun.github.io)
@@ -27,11 +27,31 @@ redirect_from:
 ======
 <ol>
 <li>
+  <strong style="color:#0b5394">[AAAI'27]</strong> <b>Request-Level Energy Attribution for Batched LLM Serving.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
+  <br/>
+  <b>Qi Luo</b>, Kunlin Li, Ziwen Wang, Dongsheng Wang, and Yun Chen.
+  <br/>
+  <em>Annual Conference of the Association for the Advancement of Artificial Intelligence (<strong>13.2%</strong> acceptance rate).</em>
+  <br/>
+  <span style="color:#00688A;">[<a href="https://arxiv.org/abs/2608.00026" style="text-decoration:none; color:#00688A;">paper</a>]</span>
+</li>
+
+<li>
+  <strong style="color:#0b5394">[AAAI'27]</strong> <b>Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
+  <br/>
+  <b>Qi Luo</b>, Kunlin Li, Ziwen Wang, Dongsheng Wang, and Yun Chen.
+  <br/>
+  <em>Annual Conference of the Association for the Advancement of Artificial Intelligence (<strong>13.2%</strong> acceptance rate).</em>
+  <br/>
+  <span style="color:#00688A;">[<a href="https://arxiv.org/abs/2611.34954" style="text-decoration:none; color:#00688A;">paper</a>]</span>
+</li>
+
+<li>
   <strong style="color:#0b5394">[SC'26]</strong> <b>PHANTOM: Phase-Aware Power Management for Energy-Efficient LLM Training.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
   <br/>
   <b>Qi Luo</b>, Kunlin Li, Changxi Liu, Dongsheng Wang, and Yun Chen.
   <br/>
-  <em>The International Conference for High Performance Computing, Networking, Storage, and Analysis.</em>
+  <em>The International Conference for High Performance Computing, Networking, Storage, and Analysis (<strong>19.2%</strong> acceptance rate).</em>
   <br/>
   <span style="color:#00688A;">[<a href="{{ '/files/sc26_phantom.pdf' | relative_url }}" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="{{ '/files/sc26_phantom_slides.pdf' | relative_url }}" style="text-decoration:none; color:#00688A;">slides</a>] [<a href="{{ '/files/sc26_phantom_teaser.mp4' | relative_url }}" style="text-decoration:none; color:#00688A;">teaser video</a>]</span>
 </li>
@@ -47,43 +67,13 @@ redirect_from:
 </li>
 
 <li>
-  <strong style="color:#0b5394">[NeurIPS'25]</strong> <b>Decompile-Bench: Million-Scale Binary-Source Function Pairs for Real-World Binary Decompilation.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
-  <br/>
-  Hanzhuo Tan, Xiaolong Tian, Hanrui Qi, Jiaming Liu, Zuchen Gao, Siyi Wang, <b>Qi Luo</b>, Jing Li, and Yuqun Zhang.
-  <br/>
-  <em>Conference on Neural Information Processing Systems, Datasets and Benchmarks Track.</em>
-  <br/>
-  <span style="color:#00688A;">[<a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/079cf13ae174c31f148207d94d213bdc-Abstract-Datasets_and_Benchmarks_Track.html" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="https://github.com/albertan017/LLM4Decompile/tree/main/decompile-bench" style="text-decoration:none; color:#00688A;">code</a>] [<a href="https://huggingface.co/collections/LLM4Binary/decompile-bench-68259091c8d49d0ebd5efda9" style="text-decoration:none; color:#00688A;">Dataset</a>]</span>
-</li>
-
-<li>
   <strong style="color:#0b5394">[TOSEM'25]</strong> <b>Prompt-based Code Completion via Multi-Retrieval Augmented Generation.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
   <br/>
-  Hanzhuo Tan, <b>Qi Luo</b> (co-first author), Ling Jiang, Zizheng Zhan, Jing Li, Haotian Zhang, and Yuqun Zhang.
+  <u>Hanzhuo Tan<sup>*</sup>, <b>Qi Luo</b><sup>*</sup></u>, Ling Jiang, Zizheng Zhan, Jing Li, Haotian Zhang, and Yuqun Zhang.
   <br/>
   <em>ACM Transactions on Software Engineering and Methodology.</em>
   <br/>
   <span style="color:#00688A;">[<a href="https://dl.acm.org/doi/abs/10.1145/3725812" style="text-decoration:none; color:#00688A;">paper</a>]</span>
-</li>
-
-<li>
-  <strong style="color:#0b5394">[TSE'25]</strong> <b>Condor: A Code Discriminator Integrating General Semantics with Code Details.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
-  <br/>
-  Qingyuan Liang, Zhao Zhang, Chen Liu, Zeyu Sun, Wenjie Zhang, Yizhou Chen, Zixiao Zhao, <b>Qi Luo</b>, Wentao Wang, Yanjie Jiang, Yingfei Xiong, and Lu Zhang.
-  <br/>
-  <em>IEEE Transactions on Software Engineering.</em>
-  <br/>
-  <span style="color:#00688A;">[<a href="https://doi.org/10.1109/TSE.2025.3620145" style="text-decoration:none; color:#00688A;">paper</a>]</span>
-</li>
-
-<li>
-  <strong style="color:#0b5394">[ACL'25 Findings]</strong> <b>Grammar-Based Code Representation: Is It a Worthy Pursuit for LLMs?</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
-  <br/>
-  Qingyuan Liang, Zhao Zhang, Zeyu Sun, Zheng Lin, <b>Qi Luo</b>, Yueyi Xiao, Yizhou Chen, Yuqun Zhang, Haotian Zhang, Lu Zhang, Bin Chen, and Yingfei Xiong.
-  <br/>
-  <em>Findings of the Association for Computational Linguistics: ACL.</em>
-  <br/>
-  <span style="color:#00688A;">[<a href="https://aclanthology.org/2025.findings-acl.807" style="text-decoration:none; color:#00688A;">paper</a>]</span>
 </li>
 
 <li>
@@ -98,22 +88,14 @@ redirect_from:
    <br/>
    Hanzhuo Tan, <b>Qi Luo</b>, Jing Li, and Yuqun Zhang.
    <br/>
-   <em>Conference on Empirical Methods in Natural Language Processing.</em>
+   <em>Conference on Empirical Methods in Natural Language Processing (<strong>20.8%</strong> acceptance rate).</em>
    <br/>
    <span style="color:#00688A;">[<a href="https://aclanthology.org/2024.emnlp-main.203" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="https://github.com/albertan017/LLM4Decompile" style="text-decoration:none; color:#00688A;">code</a>] [<a href="https://huggingface.co/LLM4Binary" style="text-decoration:none; color:#00688A;">models</a>]</span>
 </li>
 
-<li>
-  <strong style="color:#0b5394">[FSE'23]</strong> <b>Enhancing Coverage-Guided Fuzzing via Phantom Program.</b> <strong style="color:#E25E37;float:right">CCF-A</strong>
-  <br/>
-  Mingyuan Wu, Kunqiu Chen, <b>Qi Luo</b>, Jiahong Xiang, Ji Qi, Junjie Chen, Heming Cui, and Yuqun Zhang.
-  <br/>
-  <em>ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering.</em>
-  <br/>
-  <span style="color:#00688A;">[<a href="https://dl.acm.org/doi/10.1145/3611643.3616294" style="text-decoration:none; color:#00688A;">paper</a>]</span>
-</li>
-
 </ol>
+
+<p><small><em>* Equal contribution.</em></small></p>
 
 💼 Experience
 ======
