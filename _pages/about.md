@@ -33,7 +33,7 @@ redirect_from:
   <br/>
   <em>Annual Conference of the Association for the Advancement of Artificial Intelligence (<strong>13.2%</strong> acceptance rate).</em>
   <br/>
-  <span style="color:#00688A;">[<a href="https://arxiv.org/abs/2608.00026" style="text-decoration:none; color:#00688A;">paper</a>]</span>
+  <span style="color:#00688A;">[<a href="https://arxiv.org/abs/2608.00026" style="text-decoration:none; color:#00688A;">paper</a>] [<a href="https://github.com/rocky-lq/llm-energy-attribution" style="text-decoration:none; color:#00688A;">code</a>]</span>
 </li>
 
 <li>
